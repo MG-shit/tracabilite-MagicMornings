@@ -1,15 +1,273 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Notre histoire</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notre histoire | Audrakwilia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--violet:#543044;
+--peche:#F3CAA6;
+--secondaire:#E6B183;
+--fond:#F8F1E8;
+--texte:#6A4F5B;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:var(--fond);
+font-family:'Cormorant Garamond',serif;
+color:var(--texte);
+line-height:1.8;
+}
+
+.hero{
+background:linear-gradient(
+rgba(84,48,68,0.65),
+rgba(84,48,68,0.65)
+),
+url("Mascotte.png");
+background-size:cover;
+background-position:center;
+min-height:65vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+}
+
+.hero-content{
+max-width:900px;
+color:white;
+}
+
+.hero h1{
+font-size:5rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.6rem;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:60px 25px;
+}
+
+.section{
+margin-bottom:70px;
+}
+
+.section h2{
+font-size:2.8rem;
+color:var(--violet);
+margin-bottom:20px;
+border-bottom:2px solid var(--secondaire);
+padding-bottom:10px;
+}
+
+.section p{
+font-size:1.4rem;
+margin-bottom:20px;
+}
+
+.story-card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+margin-top:20px;
+}
+
+.values{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.value{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.value h3{
+color:var(--violet);
+margin-bottom:10px;
+font-size:1.4rem;
+}
+
+.back{
+display:inline-block;
+margin-top:30px;
+padding:15px 25px;
+background:var(--violet);
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-family:'Space Mono',monospace;
+}
+
+.footer{
+text-align:center;
+padding:40px;
+background:var(--violet);
+color:white;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+font-size:1.2rem;
+}
+
+.section h2{
+font-size:2rem;
+}
+
+.section p{
+font-size:1.15rem;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
-<h1>Notre histoire</h1>
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>L'histoire d'Audrakwilia</h1>
 
 <p>
-Cette page sera complétée prochainement.
+Là où la nature, l'innovation et l'imaginaire se rencontrent.
 </p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<section class="section">
+
+<h2>🌸 La naissance d'une idée</h2>
+
+<div class="story-card">
+
+<p>
+Audrakwilia est née en septembre 2026 de la rencontre de trois étudiants en BUT Génie Biologique : Cassandra Martin, Akwilin Blanchard et Audrey Machard de Gramont.
+</p>
+
+<p>
+Partageant un intérêt commun pour l'alimentation, l'innovation et le bien-être, ils ont souhaité imaginer un produit capable de répondre à un problème du quotidien : le manque de temps au petit-déjeuner.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>🍃 Magic Mornings</h2>
+
+<div class="story-card">
+
+<p>
+Magic Mornings est le premier produit développé par la marque. Cette boisson a été pensée pour remplacer ou compléter un petit-déjeuner traditionnel lorsque le temps manque.
+</p>
+
+<p>
+Notre ambition est simple : proposer une solution pratique, nourrissante et agréable à consommer afin de bien commencer la journée.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>✨ Nos valeurs</h2>
+
+<div class="values">
+
+<div class="value">
+<h3>🌱 Vegan</h3>
+<p>Une recette pensée sans ingrédients d'origine animale.</p>
+</div>
+
+<div class="value">
+<h3>💚 Équilibrée</h3>
+<p>Des ingrédients sélectionnés pour apporter énergie et satiété.</p>
+</div>
+
+<div class="value">
+<h3>🌍 Durable</h3>
+<p>Un engagement contre le gaspillage grâce à la consigne des bouteilles.</p>
+</div>
+
+<div class="value">
+<h3>🌸 Naturelle</h3>
+<p>Des ingrédients inspirés du monde végétal et floral.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>🧝 L'univers Audrakwilia</h2>
+
+<div class="story-card">
+
+<p>
+Nous souhaitions créer une marque possédant une identité unique. C'est pourquoi chaque parfum est associé à une mascotte inspirée du monde floral et elfique.
+</p>
+
+<p>
+Ces personnages racontent l'histoire de nos créations et permettent de reconnaître immédiatement l'univers Audrakwilia. Ils représentent la rencontre entre la nature, la poésie et l'innovation alimentaire.
+</p>
+
+</div>
+
+<a href="index.html" class="back">
+← Retour à l'accueil
+</a>
+
+</section>
+
+</div>
+
+<footer class="footer">
+
+Audrakwilia • Magic Mornings
+
+</footer>
 
 </body>
 </html>

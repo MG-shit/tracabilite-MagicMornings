@@ -1,15 +1,257 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-<title>Consigne des bouteilles</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Consigne des bouteilles | Audrakwilia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--violet:#543044;
+--peche:#F3CAA6;
+--secondaire:#E6B183;
+--fond:#F8F1E8;
+--texte:#6A4F5B;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:var(--fond);
+font-family:'Cormorant Garamond',serif;
+color:var(--texte);
+line-height:1.8;
+}
+
+.hero{
+background:
+linear-gradient(
+rgba(84,48,68,0.65),
+rgba(84,48,68,0.65)
+),
+url("banniere-magic-mornings.png");
+background-size:cover;
+background-position:center;
+min-height:55vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+}
+
+.hero-content{
+max-width:900px;
+color:white;
+}
+
+.hero h1{
+font-size:4.5rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.5rem;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:60px 25px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+margin-bottom:40px;
+}
+
+.section-title{
+font-size:2.5rem;
+color:var(--violet);
+margin-bottom:20px;
+border-bottom:2px solid var(--secondaire);
+padding-bottom:10px;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.step{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.step h3{
+color:var(--violet);
+margin-bottom:10px;
+}
+
+.info{
+background:#FFF;
+border-left:6px solid var(--secondaire);
+padding:25px;
+margin-top:20px;
+border-radius:10px;
+}
+
+.back{
+display:inline-block;
+margin-top:30px;
+padding:15px 25px;
+background:var(--violet);
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-family:'Space Mono',monospace;
+}
+
+.footer{
+background:var(--violet);
+color:white;
+text-align:center;
+padding:40px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+font-size:1.2rem;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+}
+
+</style>
 </head>
+
 <body>
 
-<h1>Consigne des bouteilles</h1>
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>♻️ La consigne des bouteilles</h1>
 
 <p>
-Cette page sera complétée prochainement.
+Chaque bouteille rapportée participe à préserver les ressources naturelles.
 </p>
 
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2 class="section-title">🌿 Notre engagement</h2>
+
+<p>
+Depuis le 3 décembre 2026, les bouteilles et capsules Magic Mornings sont consignées afin de favoriser leur réemploi et leur revalorisation dans notre cycle de production.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2 class="section-title">🧚 Comment participer ?</h2>
+
+<div class="steps">
+
+<div class="step">
+<h3>① Dégustez</h3>
+<p>Profitez de votre boisson Magic Mornings.</p>
+</div>
+
+<div class="step">
+<h3>② Nettoyez</h3>
+<p>Rincez votre bouteille après utilisation.</p>
+</div>
+
+<div class="step">
+<h3>③ Rapportez</h3>
+<p>Déposez-la dans nos boutiques ou magasins partenaires.</p>
+</div>
+
+<div class="step">
+<h3>④ Réutilisez</h3>
+<p>Votre bouteille rejoint un nouveau cycle de vie.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2 class="section-title">🌎 Pourquoi consigner ?</h2>
+
+<div class="info">
+
+<p>
+Le réemploi des bouteilles permet de réduire fortement l'empreinte carbone liée à la production du verre.
+</p>
+
+<p>
+Une bouteille réutilisée jusqu'à cinq fois peut représenter une empreinte d'environ 20 g de CO₂ équivalent contre environ 120 g pour une bouteille neuve.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2 class="section-title">✨ Une fabrication plus responsable</h2>
+
+<p>
+Afin de limiter notre impact environnemental, nous valorisons les bouteilles récupérées et favorisons les solutions énergétiques permettant de réduire les émissions liées au cycle du verre.
+</p>
+
+<p>
+Notre démarche s'inscrit dans une logique d'économie circulaire où chaque bouteille peut connaître plusieurs vies avant d'être recyclée.
+</p>
+
+</div>
+
+<a href="index.html" class="back">
+← Retour à l'accueil
+</a>
+
+</div>
+
+<footer class="footer">
+
+Audrakwilia • Magic Mornings
+
+</footer>
+
 </body>
+
 </html>
